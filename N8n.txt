@@ -1,0 +1,49 @@
+
+
+Le problème : les demandes entrantes (formulaire, e-mail) sont traitées en retard ou à la main, 
+et les prospects chauds se perdent dans le lot.
+
+Ce que fait la démo :
+
+Un formulaire de contact est rempli.
+Ton code récupère le site web de l'entreprise du prospect et le résume.
+L'IA attribue un score au lead (chaud, tiède, froid) et en explique la raison.
+Le lead part dans un CRM (HubSpot gratuit) avec toutes ces informations.
+Un brouillon de réponse personnalisée est préparé, et le commercial est notifié (Slack ou e-mail) si le 
+lead est chaud.
+
+
+
+
+validation du formulaire 
+
+recupération des données du prospect 
+
+analyse du site du prospect par Ia 
+
+qualification de la proposition (lead)
+
+Action :
+lead chaud : notification immédiate au commercial et brouillon de réponse personnalisée ;
+lead tiède : e-mail automatique avec un lien de prise de rendez-vous ;
+lead froid ou hors cible : réponse polie, sans mobiliser personne.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,37 @@
+
+
+Nom du site : DMS (digital marketing serices)
+
+théme : 
+
+
+simple page de présentation du service, avec un formulaire de contact dans la dernière section.
+
+le bouton contact us , redirige vers la dernier section qui est le formulaire 
+
+dans se formulaire , l'utilisateur doit renseigner  : le services qu'il souhaite , son budget , 
+le nom de son entreprise , l'url de son site web (s'il existe ) , le nom de l'utilisateur , son adresse 
+mail , 
+
+le format des données en sortie doivent etre comme ça : 
+
+{
+  "name": "Marie Dupont",
+  "email": "marie@entreprise.fr",
+  "company": "Logistique Martin",
+  "website": "https://www.entreprise.fr",
+  "service": "refonte_pro",
+  "service_label": "Refonte Pro",
+  "budget": "3000_8000",
+  "budget_label": "3 000 € – 8 000 €",
+  "message": "...",
+  "source": "site_agence_pixel",
+  "page_url": "...",
+  "submitted_at": "2026-12-21T08:10:00.000Z"
+}
+
+
+
+dans la barre de navigation , tu peux retirer les élements qu'il y'a pas sur notre site  comme work ,
+testimonies, articles
+
