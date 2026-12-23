@@ -3,7 +3,7 @@
 // Exemple : "https://mon-serveur.fr/api/contact" ou un webhook.
 // Tant qu'elle est vide, rien n'est envoyé : le JSON s'affiche à l'écran.
 const ENDPOINT =
-  "https://karim-tito.app.n8n.cloud/webhook-test/b2c27d23-6361-4c11-8f72-bf81cb9f0e89";
+  "https://karim-tito.app.n8n.cloud/webhook/b2c27d23-6361-4c11-8f72-bf81cb9f0e89";
 const SOURCE = "site_agence_pixel";
 // ---------------------------------------------------------------
 
